@@ -1,0 +1,19 @@
+# python files
+__pycache__
+.envrc
+.venv
+
+# node stuff
+node_modules
+yarn-error.log
+.cache
+coverage
+
+# cache files
+.bc/*.html
+main/db.sqlite3
+.static
+._staticfiles
+
+# local settings
+main/settings/local.py
