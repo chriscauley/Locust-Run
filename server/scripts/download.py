@@ -45,6 +45,7 @@ def get_willy():
                 weather.save()
 
 def get_meteo():
+    # TODO meteo supports multiple locations at once. Use this to optimize query and avoid having to pay for a higher tier
     cache_session = requests_cache.CachedSession('.cache', expire_after = 3600)
     retry_session = retry(cache_session, retries = 5, backoff_factor = 0.2)
     openmeteo = openmeteo_requests.Client(session = retry_session)
